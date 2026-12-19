@@ -24,7 +24,6 @@
 <img src="assets/section-2.svg" width="100%" alt="Passenger profile"/>
 
 ```yaml
-passenger: Pritam Chanda
 status: Computer Science Student
 route: [Software Development, AI, Cybersecurity]
 mission: Build meaningful technology and keep learning
@@ -49,10 +48,6 @@ mission: Build meaningful technology and keep learning
 **DATABASES**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&theme=dark"/>
-
-**CLOUD / DEVOPS / TOOLS**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins,linux,kali,git,github,vscode,figma,postman,webpack,vite&perline=8&theme=dark"/>
 
 </div>
 
